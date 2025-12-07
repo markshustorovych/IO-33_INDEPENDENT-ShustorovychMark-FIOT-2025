@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самостійна робота 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-content">
+        <header>
+            <h1>Самостійна робота №1</h1>
+            <p>Студент групи ІО-33 Шусторович Марк</p>
+        </header>
+
+        <hr>
+
+        <div class="task-block">
+            <h2>Посилання</h2>
+            <ul>
+                <li><a href="https://google.com" target="_blank">Google (нова вкладка)</a></li>
+                <li><a href="#form-section">Перейти до форми внизу</a></li>
+                <li><a href="mailto:test@test.com">Написати листа</a></li>
+            </ul>
+        </div>
+
+        <div class="task-block">
+            <h2>Списки</h2>
+            
+            <h3>Маркований</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>VS Code</li>
+            </ul>
+
+            <h3>Нумерований</h3>
+            <ol>
+                <li>Створити репозиторій</li>
+                <li>Написати код</li>
+                <li>Зробити коміт</li>
+            </ol>
+
+            <h3>Список визначень</h3>
+            <dl>
+                <dt>Тег</dt>
+                <dd>Елемент мови розмітки.</dd>
+                <dt>Атрибут</dt>
+                <dd>Додаткова властивість тега.</dd>
+            </dl>
+        </div>
+
+        <div class="task-block">
+            <h2>Таблиця</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>День</th>
+                        <th>Предмет</th>
+                        <th>Кабінет</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Понеділок</td>
+                        <td>Математика</td>
+                        <td>101</td>
+                    </tr>
+                    <tr>
+                        <td>Програмування</td>
+                        <td>202</td>
+                    </tr>
+                    <tr>
+                        <td>Вівторок</td>
+                        <td colspan="2" style="text-align: center;">Вихідний</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="task-block">
+            <h2>Зображення</h2>
+            <p>Звичайне фото:</p>
+            <img src="img/photo.jpg" alt="Моє фото" width="300">
+        </div>
+
+        <div class="task-block" id="form-section">
+            <h2>Форма</h2>
+            <form action="#">
+                <label>Ім'я:</label><br>
+                <input type="text" name="username" required><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" name="useremail"><br><br>
+
+                <label>Курс:</label><br>
+                <input type="radio" name="course" value="1"> 1 курс
+                <input type="radio" name="course" value="2" checked> 2 курс
+                <input type="radio" name="course" value="3"> 3 курс
+                <br><br>
+
+                <label>Предмети:</label><br>
+                <input type="checkbox" name="subject" value="html"> HTML
+                <input type="checkbox" name="subject" value="css"> CSS
+                <br><br>
+
+                <label>Факультет:</label><br>
+                <select name="faculty">
+                    <option value="fiot">ФІОТ</option>
+                    <option value="ipsa">ІПСА</option>
+                </select>
+                <br><br>
+
+                <label>Повідомлення:</label><br>
+                <textarea name="text" rows="3"></textarea>
+                <br><br>
+
+                <button type="submit">Відправити</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>2025, ФІОТ</p>
+        </footer>
+    </div>
+
+</body>
+</html>
